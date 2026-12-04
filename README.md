@@ -1,5 +1,7 @@
 # Percolación por enlaces en la red kagome
 
+**English submission for Physics Commons.** [Result, proof outline and CPU reproduction](submission/README.md) · [Recorded verification output](check_output.txt)
+
 El [certificado del hito de PC-842 y la estrategia hacia el valor exacto](PC-842-estrategia.md) dan \(0.523680<p_c<0.525534\) mediante comparación de conexiones entre dos extremos. El valor exacto sigue abierto. Los siguientes resultados documentan la etapa inicial que permitió elegir el criterio de comparación.
 
 ## Primera versión reproducible

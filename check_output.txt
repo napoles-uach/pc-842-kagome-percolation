@@ -1,0 +1,43 @@
+Verified TwoTerminal
+Verified ProductComparison
+Verified Exhaustion
+Verified NetworkComparison
+Verified Geometry
+Verified Honeycomb
+Verified CellBonds
+Verified MeasureExhaustion
+Verified Certificate
+Verified PartitionCoverage
+Verified WiringSemantics
+Verified BondLaw
+Verified NumericalBounds
+Verified VerifiedCell
+Verified PhysicalCells
+Verified FiniteLayout
+Verified InfiniteComparison
+Verified KagomeWindows
+Verified CylinderMass
+Verified PhysicalInfinity
+Verified Threshold
+upper p=0.526000000  minimum=0.000708118077623  F=+3.60569699696e-05
+upper p=0.525534000  minimum=1.31096234369e-07  F=+6.85427092871e-07
+lower p=0.523680000  minimum=1.12539169646e-05  F=-7.18342305872e-07
+upper p=0.525533999  minimum=1.29538148e-07  F=+6.85427092871e-07
+lower p=0.523680100  minimum=1.10482068305e-05  F=-7.18342305872e-07
+Verified MathlibProbability with mathlib v4.32.2
+Verified MathlibProduct with mathlib v4.32.2
+Verified MaskEnumeration with mathlib v4.32.2
+Verified MathlibCoupling with mathlib v4.32.2
+Verified MathlibBondIndex with mathlib v4.32.2
+Verified MathlibThreshold with mathlib v4.32.2
+Verified PhysicalWitness with mathlib v4.32.2
+Verified MartiniProduct with mathlib v4.32.2
+'KagomeThreshold.physical_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Certificate.lowerReport._native.native_decide.ax_1_1,
+ Certificate.lowerWitnessReport._native.native_decide.ax_1_1,
+ Certificate.milestoneReport._native.native_decide.ax_1_1,
+ Certificate.upperReport._native.native_decide.ax_1_1,
+ Certificate.upperWitnessReport._native.native_decide.ax_1_1]
+Verified KagomeThreshold with mathlib v4.32.2
