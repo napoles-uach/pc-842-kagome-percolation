@@ -4,6 +4,8 @@ El [certificado del hito de PC-842 y la estrategia hacia el valor exacto](PC-842
 
 ## Primera versión reproducible
 
+La versión `v0.2.0` construye en Lean las medidas de probabilidad de los enlaces físicos de ambas redes. A partir de la fase publicada de martini en dos puntos, el teorema da **0.523680100 ≤ p_c ≤ 0.525533999** para kagome. Las instrucciones permiten reproducir el certificado en CPU y contrastar los resultados exactos con los dos verificadores Python. [Demostración y reproducción](formal/README.md)
+
 La etiqueta Git `v0.1.0` identifica el código y los datos del certificado del 4 de diciembre de 2026. Physics Commons aceptó el problema propuesto por José Manuel Nápoles-Duarte. La demostración de las cotas está pendiente de revisión externa. [Ficha de PC-842](https://github.com/OpenRSI-Foundation/physics-commons/issues/89#issuecomment-7397277099)
 
 Para reproducir esta versión desde una copia del repositorio se necesita Python 3.9 o posterior con la biblioteca estándar.
