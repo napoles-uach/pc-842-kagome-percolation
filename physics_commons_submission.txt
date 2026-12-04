@@ -1,0 +1,46 @@
+[New problem] Determine the kagome bond-percolation threshold and prove a sharper upper bound
+
+### Field
+
+Statistical mechanics and probability.
+
+### Statement
+
+Consider the infinite planar kagome lattice, the periodic tiling with vertex configuration (3,6,3,6). Each edge is open independently with the same probability p. Let θ(p) be the probability that a fixed vertex belongs to an infinite open cluster, and define p_c = inf{p ∈ [0,1] : θ(p) > 0}.
+
+Determine p_c exactly and prove the result. A concrete intermediate challenge is to prove p_c ≤ 263/500 = 0.5260 by a deterministic, independently checkable argument. A certified improvement of either endpoint of the published interval below would also count as partial progress.
+
+### Best known result
+
+Wierman (2017) proved 0.522551 < p_c < 0.526490. These are the strongest deterministic bounds we located. Scullard and Jacobsen (2020) estimated p_c = 0.52440499916744820(1) by extrapolating finite-size data. The parenthetical digit measures numerical uncertainty. Wierman, Yu and Huang (2015) had already used stochastic comparison to rule out the value proposed by Tsallis in 1982.
+
+### Why it matters
+
+This threshold locates the onset of connectivity across arbitrarily large scales in a two-dimensional random medium. The kagome lattice provides a case where numerical estimates are exceptionally precise and the rigorously established interval remains much wider. An improved proof would test which local connectivity information suffices to control percolation on an infinite lattice.
+
+### How an answer can be checked
+
+For an exact value, provide a proof identifying the threshold of the infinite homogeneous bond model. For the intermediate upper bound, one possible submission is a finite coupling certificate. Specify both substitution cells, their compatible edge-disjoint tilings of the two infinite lattices, the model used for comparison and a theorem locating its critical surface. Give the boundary-partition probabilities and a monotone coupling showing that the kagome cell dominates the comparison cell in the required direction. Supply reproducible arithmetic and the argument passing from the coupling to the infinite-lattice inequality. Other rigorous proof methods are welcome. A finite-cell crossing probability or a root of a finite critical polynomial alone does not establish the bound.
+
+### Sources
+
+- J. C. Wierman, G. Yu and T. Huang (2015), “A Disproof of Tsallis' Bond Percolation Threshold Conjecture for the Kagome Lattice.” https://doi.org/10.37236/5117
+- J. C. Wierman (2017), “On bond percolation threshold bounds for Archimedean lattices with degree three.” https://doi.org/10.1088/1751-8121/aa76f0
+- C. R. Scullard and J. L. Jacobsen (2020), “Bond percolation thresholds on Archimedean lattices from critical polynomial roots.” https://doi.org/10.1103/PhysRevResearch.2.012050
+- C. R. Scullard, J. L. Jacobsen and R. M. Ziff (2020), “Critical percolation on the kagome hypergraph.” The authors explicitly identify kagome bond percolation as an unsolved special case. https://arxiv.org/abs/2009.01913
+
+Related catalog entry: PC-639 concerns site percolation on the square lattice. The present problem concerns bond percolation on the kagome lattice. The historical question is credited to the cited literature. The numerical milestone of 263/500 is proposed here. AI tools assisted with preparing the submission and checking numerical comparisons.
+
+### Contributors
+
+José Manuel Nápoles-Duarte | Universidad Autónoma de Chihuahua, México | | | proposer
+
+### Confirmation
+
+- [x] The statement is written in my own words (or quotes are marked and attributed), and every source is real.
+- [x] I agree that the text of this issue is published under CC BY 4.0.
+
+### Credit consent
+
+- [x] I agree to be credited as an author on OpenRSI-Physics follow-up papers according to contribution (each listed contributor has agreed).
+- [x] The website may show contributors' names and affiliations.
